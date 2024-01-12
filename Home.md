@@ -9,6 +9,8 @@ Email: dhanya.jagannathan@mail.utoronto.ca
 
 # Journal
 
+1. [Entry 1: GitHub Set-up ](https://github.com/bcb420-2024/Dhanya_Jagannathan/wiki/Entry-1:-GitHub-Setup)
+
 
 
 
