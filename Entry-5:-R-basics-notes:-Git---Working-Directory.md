@@ -7,6 +7,8 @@ To locate files in computer, need to specify filename and its directory. Working
 
 ### 3. Help in R
 `help()` or `?<function name>`: help in understand what a particular function does, etc. 
-`apropos(<keyword>)`: finds list of functions that have keyword. 
+`apropos(<keyword>)`: finds list of functions that have keyword. Case-sensitive. 
+`dput()` and `head()`: use these functions to create a small, reproducible dataset s.t. a helper can easily understand and decide how to help you. Aka, always post minimal code that reproduces your error.
+ 
 
 
