@@ -12,3 +12,12 @@ Can specify the number of rows that we want in a vector: `plasmidData[c(1, 2), ]
 Ex: `grep("Tet", plasmidData$Marker)`. Will look for the specified substring in the current column, and return the indices of the relevant positions that have that substring as a vector. 
 
 `order()`: gives the indices of the elements (where the elements are sorted). 
+
+
+### 2. Control Structures of R
+
+Conditional expressions: anything that can be converted into TRUE or FALSE. 
+Vectorized == can apply it to a whole vector of conditions at once. 
+
+
+
