@@ -19,7 +19,7 @@ Email: dhanya.jagannathan@mail.utoronto.ca
 8. [Entry 8: R basics notes: Subsetting and Filtering](https://github.com/bcb420-2024/Dhanya_Jagannathan/wiki/Entry-8:-R-basics-notes:-Subsetting-and-Filtering)
 9. [Entry 9: R basics notes: R Plots](https://github.com/bcb420-2024/Dhanya_Jagannathan/wiki/Entry-9:-R-basics-notes:-R-Plots)
 10. [Entry 10: Bioinformatics Basics](https://github.com/bcb420-2024/Dhanya_Jagannathan/wiki/Entry-10:-Bioinformatics-Basics)
-11. [Entry 11: Assignment 1‐ Dataset Selection and Initial Processing](https://github.com/bcb420-2024/Dhanya_Jagannathan/wiki/Entry-11:-Assignment-1%E2%80%90-Dataset-Selection---Initial-Processing)
+11. [Entry 11: Assignment 1‐ Dataset Selection and Initial Processing](https://github.com/bcb420-2024/Dhanya_Jagannathan/wiki/Entry-11:-Assignment-1%E2%80%90-Dataset-Selection-and-Initial-Processing)
 
 
 
