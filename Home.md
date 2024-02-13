@@ -12,6 +12,12 @@ Email: dhanya.jagannathan@mail.utoronto.ca
 1. [Entry 1: GitHub Set-up](https://github.com/bcb420-2024/Dhanya_Jagannathan/wiki/Entry-1:-GitHub-Setup)
 2. [Entry 2: Docker Set-up](https://github.com/bcb420-2024/Dhanya_Jagannathan/wiki/Entry-2:-Docker-Set%E2%80%90up)
 3. [Entry 3: Creating my own docker image](https://github.com/bcb420-2024/Dhanya_Jagannathan/wiki/Entry-3:-Creating-my-own-docker-image)
+4. [Entry 4: R basics notes: Docker Packages](https://github.com/bcb420-2024/Dhanya_Jagannathan/wiki/Entry-4:-R-Basics-Notes:-Docker---Packages)
+5. [Entry 5: R basics notes: Git Working Directory](https://github.com/bcb420-2024/Dhanya_Jagannathan/wiki/Entry-5:-R-basics-notes:-Git---Working-Directory) 
+6. [Entry 6: R basics notes: R Syntax Scalars Vectors](https://github.com/bcb420-2024/Dhanya_Jagannathan/wiki/Entry-6:-R-basics-notes:-R-Syntax---Scalars---Vectors) 
+7. [Entry 7: R basics notes: Data frames Lists](https://github.com/bcb420-2024/Dhanya_Jagannathan/wiki/Entry-7:-R-basics-notes:-Data-frames---Lists) 
+8. [Entry 8: R basics notes: Subsetting and Filtering](https://github.com/bcb420-2024/Dhanya_Jagannathan/wiki/Entry-8:-R-basics-notes:-Subsetting-and-Filtering)
+9. [Entry 9: R basics notes: R Plots](https://github.com/bcb420-2024/Dhanya_Jagannathan/wiki/Entry-9:-R-basics-notes:-R-Plots)
 
 
 
