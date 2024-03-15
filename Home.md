@@ -21,7 +21,7 @@ Email: dhanya.jagannathan@mail.utoronto.ca
 10. [Entry 10: Bioinformatics Basics](https://github.com/bcb420-2024/Dhanya_Jagannathan/wiki/Entry-10:-Bioinformatics-Basics)
 11. [Entry 11: Assignment 1‐ Dataset Selection and Initial Processing](https://github.com/bcb420-2024/Dhanya_Jagannathan/wiki/Entry-11:-Assignment-1%E2%80%90-Dataset-Selection-and-Initial-Processing)
 12. [Entry 12: Homework Assignment- Annotation Sources](https://github.com/bcb420-2024/Dhanya_Jagannathan/wiki/Entry-12:-Homework-Assignment%E2%80%90-Annotation-Sources)
-
+13. [Entry 13: Assignment 2- Differential Gene Expression and Preliminary ORA](https://github.com/bcb420-2024/Dhanya_Jagannathan/wiki/Entry-14:-Assignment-2%E2%80%90-Differential-Gene-expression-and-Preliminary-ORA)
 
 
 
