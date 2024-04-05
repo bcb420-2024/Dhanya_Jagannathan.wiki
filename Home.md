@@ -34,5 +34,10 @@ Below, you will find all of my journal entries which are organized by Course Set
 
 
 
+## Assigned Readings
+
+
+
+
 
 
