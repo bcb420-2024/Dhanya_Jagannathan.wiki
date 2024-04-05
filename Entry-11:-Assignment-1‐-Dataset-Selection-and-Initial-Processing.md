@@ -29,7 +29,6 @@ missing <- supplementary_files[[1]][!unlist(
   })
 )]
 
-# download the missing supplementary file
 if(length(missing) == 1) {
   #get supp file
   supp_files = getGEOSuppFiles(dataSetId, 
