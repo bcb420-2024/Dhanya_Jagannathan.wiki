@@ -8,4 +8,46 @@ The expression dataset that I have selected is [GSE221253](https://www.ncbi.nlm.
 
 
 ## Initial Processing 
-In order to do the initial processing steps to prepare my dataset for future assignments, I read up on the class lecture notes that went over how to download the dataset, how to map to HUGO symbols, and how to filter and normalize the dataset. I also learned a lot of cool neat R techniques along the way, when figuring out how to make my RNotebook as clean and concise as possible. As I worked through typing up the RNotebook, I realized the importance of reproducible research, and how it really enables people to replicate analyses of interest without having to worry about dependencies, extra packages, extra softwares, etc. 
+In order to do the initial processing steps to prepare my dataset for future assignments, I read up on the class lecture notes that went over how to download the dataset, how to map to HUGO symbols, and how to filter and normalize the dataset. I also learned a lot of cool neat R techniques along the way, when figuring out how to make my RNotebook as clean and concise as possible. As I worked through typing up the RNotebook, I realized the importance of reproducible research, and how it really enables people to replicate analyses of interest without having to worry about dependencies, extra packages, extra softwares, etc. I first started out my notebook by importing relevant packages that I will be using. 
+
+### Information on Dataset Samples
+Based on some supplementary files associated with the paper, each patient constitutes two samples (one taken at pre-ACT, and another taken after ACT). The table I generated in my R notebook show additional sample information like what kind of tissue the samples came from. **This experiment contains 13 biological replicates (13 patients). I am also not quite sure whether there are technical replicates associated with this experiment, and don't know how to handle that quite yet**
+
+### Downloading Data 
+Now that we have thoroughly analysed the sample information, we need to actually obtain the gene expression counts data. We first look at what supplementary files exist associated with the experiment, and download necessary data. 
+
+`supplementary_files = getGEOSuppFiles(dataSetId, fetch_files = FALSE)
+supplementary_files[[1]] `
+
+directory <- file.path(getwd())
+
+missing <- supplementary_files[[1]][!unlist(
+  lapply(supplementary_files[[1]], FUN=function(x) {
+    file.exists(
+      file.path(directory, dataSetId, x)
+    )
+  })
+)]
+
+# download the missing supplementary file
+if(length(missing) == 1) {
+  #get supp file
+  supp_files = getGEOSuppFiles(dataSetId, 
+                            filter_regex = missing[1], 
+                            baseDir = directory, 
+                            fetch_files = TRUE)
+}
+
+### Mapping to HUGO Gene Symbols
+
+940 genes from our original gene expression table were unable to be mapped to HUGO gene symbols. This is actually not that bad! In addition, **there does not seem to be expression values that were not unique for specific genes**. 
+
+### Dataset Filteration and Normalization 
+
+Sample based normalization ensures to adjust for variations in the data and also allows for between sample comparisons. The first code block outputs a density plot of the gene expression data BEFORE filtration and normalization. 
+The next couple of code blocks after, filters out the genes with low counts, and performs TMM normalization. Below plots represent pre- and post- normalized data. 
+![prenormalization](https://github.com/bcb420-2024/Dhanya_Jagannathan/assets/113145355/2af0f24a-66b5-4bef-af58-04383f99b6f7)
+
+![postnormalization ](https://github.com/bcb420-2024/Dhanya_Jagannathan/assets/113145355/ee8077b1-2a17-48e6-9cda-fa2923884a22)
+
+
