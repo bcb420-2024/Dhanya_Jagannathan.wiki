@@ -47,7 +47,7 @@ if(run_gsea){
 ## Results
 **1. What is the top gene set returned for the Mesenchymal sub type (+ additional stats)?** The top gene set returned for the Mesenchymal subtype is `HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDBHALLMARK%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION`, with a pvalue of 0.00, ES of 0.865, NES of 2.55, FDR of 0.00. There are 146 genes in leading edge, and the top gene associated with this gene set is FBN1 
 
-**What is the top gene set returned for the Immunoreactive subtype (+ additional stats)?** The top gene set returned for the Immunoreactive subtype is `HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE`, with a pvalue of 0.00, ES of -0.855, NES of -3.009, FDR of 0.00. There are 79 genes in leading edge, and the top gene associated with this gene set is PROCR
+**2. What is the top gene set returned for the Immunoreactive subtype (+ additional stats)?** The top gene set returned for the Immunoreactive subtype is `HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE`, with a pvalue of 0.00, ES of -0.855, NES of -3.009, FDR of 0.00. There are 79 genes in leading edge, and the top gene associated with this gene set is PROCR
 
 
 
