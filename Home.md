@@ -38,6 +38,9 @@ Below, you will find all of my journal entries which are organized by Course Set
 
 ## Assigned Readings
 
+1. [RNA Sequencing: The Teenage Years](https://github.com/bcb420-2024/Dhanya_Jagannathan/wiki/RNA-sequencing:-the-teenage-years)
+
+
 
 
 
