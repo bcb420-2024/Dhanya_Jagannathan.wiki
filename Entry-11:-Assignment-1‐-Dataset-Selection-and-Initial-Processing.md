@@ -21,22 +21,6 @@ supplementary_files[[1]] `
 
 `directory <- file.path(getwd())`
 
-`missing <- supplementary_files[[1]][!unlist(`
-  `lapply(supplementary_files[[1]], FUN=function(x) {`
-    `file.exists(`
-      `file.path(directory, dataSetId, x)`
-    `)`
-  `})`
-`)]`
-
-`if(length(missing) == 1) {`
-  `#get supp file`
-  `supp_files = getGEOSuppFiles(dataSetId, `
-                            `filter_regex = missing[1], `
-                            `baseDir = directory, `
-                            `fetch_files = TRUE)`
-`}`
-
 ### Mapping to HUGO Gene Symbols
 
 940 genes from our original gene expression table were unable to be mapped to HUGO gene symbols. This is actually not that bad! In addition, **there does not seem to be expression values that were not unique for specific genes**. 
