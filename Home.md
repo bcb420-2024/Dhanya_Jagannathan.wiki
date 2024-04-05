@@ -26,6 +26,7 @@ Below, you will find all of my journal entries which are organized by Course Set
 1. [Creating my own docker image](https://github.com/bcb420-2024/Dhanya_Jagannathan/wiki/Entry-3:-Creating-my-own-docker-image)
 2. [Homework Assignment: Annotation Sources](https://github.com/bcb420-2024/Dhanya_Jagannathan/wiki/Entry-12:-Homework-Assignment%E2%80%90-Annotation-Sources)
 3. [Homework Assignment: G:Profiler](https://github.com/bcb420-2024/Dhanya_Jagannathan/wiki/Homework-Assignment:-G:Profiler)
+4. [Homework Assignment: GSEA](https://github.com/bcb420-2024/Dhanya_Jagannathan/wiki/Homework-Assignment:-GSEA)
 
 
 ## Assignments 
